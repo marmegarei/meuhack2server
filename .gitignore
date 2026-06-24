@@ -1,0 +1,22 @@
+# Build / Gradle
+build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.eclipse/
+.settings/
+.classpath
+.project
+out/
+bin/
+
+# Minecraft dev runtime (logs, usercache.json, servers.dat, options.txt, mundos, etc.)
+run/
+
+# OS
+.DS_Store
+Thumbs.db
